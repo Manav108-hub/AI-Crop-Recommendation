@@ -1,0 +1,9 @@
+timm
+Pillow
+numpy
+matplotlib
+seaborn
+scikit-learn
+tqdm
+tensorboard
+pandas
